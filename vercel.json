@@ -1,0 +1,9 @@
+{
+  "rewrites": [{ "source": "/admin", "destination": "/admin.html" }],
+  "crons": [
+    {
+      "path": "/api/keep-alive",
+      "schedule": "0 8 * * *"
+    }
+  ]
+}
